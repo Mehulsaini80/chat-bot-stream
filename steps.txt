@@ -1,0 +1,26 @@
+agenda - chat bot creation and deploy on AWS 
+
+step 1 - we will create an virtual environment 
+
+uv venv 
+
+step 2- we wil activate this virtual environment 
+
+.venv\Scripts\activate 
+
+step3 - now we will create requirements.txt 
+
+steramlit- for ui 
+
+python-dotenv- for load our secret credentials to main files
+
+google - generativeai - this is for client SDK
+
+
+s4- uv add -r requirements.txt 
+
+s5- we will create .env file to store our credentials 
+
+s6- now we will create app.py 
+
+push repo on git hub
